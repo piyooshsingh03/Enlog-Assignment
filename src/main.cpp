@@ -26,5 +26,7 @@ void setup() {
 }
 
 void loop() {
+  Serial.println("Motor running");
+  Serial.println("running");
   // Main loop continues to run while the interrupt handles incoming Bluetooth data
 }
